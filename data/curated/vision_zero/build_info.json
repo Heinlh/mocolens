@@ -1,7 +1,7 @@
 {
   "domain": "vision_zero",
-  "built_at": "2026-11-28T07:24:09.935424+00:00",
-  "snapshot_date": "2026-11-28",
+  "built_at": "2026-11-30T19:58:17.867071+00:00",
+  "snapshot_date": "2026-11-30",
   "row_counts": {
     "fact_participants": 232236,
     "fact_crashes": 127566
